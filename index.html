@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Random HTML Page</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #74b9ff, #a29bfe);
+            color: #2d3436;
+            padding: 40px;
+        }
+        h1 {
+            text-align: center;
+        }
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            max-width: 600px;
+            margin: 30px auto;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+        }
+        button {
+            background: #6c5ce7;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        button:hover {
+            background: #4b36c3;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Welcome to a Random HTML Page</h1>
+    
+    <div class="card">
+        <p>Here is a random fun fact:</p>
+        <p id="fact">Click the button to get a random fact.</p>
+
+        <button onclick="generateFact()">Generate Fact</button>
+    </div>
+
+    <script>
+        const facts = [
+            "Bananas are berries, but strawberries aren’t.",
+            "Honey never spoils — archaeologists found edible honey in 3,000-year-old tombs.",
+            "Octopuses have three hearts.",
+            "The Eiffel Tower can grow up to 6 inches taller in the summer.",
+            "There are more stars in the universe than grains of sand on Earth."
+        ];
+
+        function generateFact() {
+            document.getElementById('fact').innerText =
+                facts[Math.floor(Math.random() * facts.length)];
+        }
+    </script>
+
+</body>
+</html>
